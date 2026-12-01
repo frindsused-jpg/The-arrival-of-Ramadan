@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>রমজান ২০২৭ - Countdown</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu&family=Hind+Siliguri:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Hind Siliguri', sans-serif;
+    background: url('https://images.unsplash.com/photo-1542816417-0983c9c9ad53?q=80&w=1920') no-repeat center center fixed;
+    background-size: cover;
+    color: #fff;
+    position: relative;
+  }
+  body::before {
+    content: '';
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(10,20,40,0.8));
+    z-index: -1;
+  }
+  header {
+    text-align: center;
+    padding: 50px 20px 20px;
+  }
+  header h1 {
+    font-size: 48px;
+    color: #FFD700;
+    text-shadow: 0 0 15px rgba(255,215,0,0.5);
+    margin-bottom: 10px;
+  }
+  header p {
+    font-size: 18px;
+    color: #ddd;
+  }
+
+  .timer {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin: 40px 20px;
+    flex-wrap: wrap;
+  }
+  .box {
+    background: rgba(255,215,0,0.15);
+    border: 2px solid #FFD700;
+    backdrop-filter: blur(10px);
+    color: #FFD700;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    width: 110px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+  }
+  .box h2 { font-size: 40px; margin: 0; }
+  .box p { margin: 5px 0 0 0; font-size: 14px; color: #fff; }
+
+  .container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+  .card {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,215,0,0.3);
+    backdrop-filter: blur(12px);
+    border-radius: 20px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+  }
+  .card h2 {
+    color: #FFD700;
+    margin-bottom: 20px;
+    font-size: 28px;
+    border-bottom: 2px solid #FFD700;
+    padding-bottom: 10px;
+  }
+  .dua {
+    margin-bottom: 25px;
+  }
+  .dua .arabic {
+    font-family: 'Noto Nastaliq Urdu', serif;
+    font-size: 24px;
+    text-align: right;
+    direction: rtl;
+    color: #FFD700;
+    margin-bottom: 10px;
+  }
+  .dua .bangla {
+    font-size: 16px;
+    color: #eee;
+    margin-bottom: 5px;
+  }
+  .dua .meaning {
+    font-size: 14px;
+    color: #aaa;
+    font-style: italic;
+  }
+  .quote {
+    background: rgba(255,215,0,0.1);
+    padding: 20px;
+    border-left: 4px solid #FFD700;
+    margin-bottom: 15px;
+    border-radius: 8px;
+  }
+  footer {
+    text-align: center;
+    padding: 30px;
+    color: #aaa;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🌙 পবিত্র রমজান ২০২৭ 🌙</h1>
+  <p>আত্মশুদ্ধির মাস আসতেছে...</p>
+</header>
+
+<div class="timer" id="timerBox">
+  <div class="box"><h2 id="days">00</h2><p>দিন</p></div>
+  <div class="box"><h2 id="hours">00</h2><p>ঘন্টা</p></div>
+  <div class="box"><h2 id="mins">00</h2><p>মিনিট</p></div>
+  <div class="box"><h2 id="secs">00</h2><p>সেকেন্ড</p></div>
+</div>
+
+<div class="container">
+  
+  <div class="card">
+    <h2>🤲 সেহেরির দোআ</h2>
+    <div class="dua">
+      <div class="arabic">نَوَيْتُ اَنْ اَصُوْمَ غَدًا</div>
+      <div class="bangla">উচ্চারণ: নাওয়াইতু আন আছুমা গাদান</div>
+      <div class="meaning">অর্থ: আমি আগামীকাল রোজা রাখার নিয়ত করলাম</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>🌅 ইফতারের দোআ</h2>
+    <div class="dua">
+      <div class="arabic">اللَّهُمَّ إِنِّي لَكَ صُمْتُ وَعَلَى رِزْقِكَ أَفْطَرْتُ</div>
+      <div class="bangla">উচ্চারণ: আল্লাহুম্মা ইন্নি লাকা সুমতু ওয়া আলা রিযক্বিকা আফতারতু</div>
+      <div class="meaning">অর্থ: হে আল্লাহ! আমি আপনার জন্যই রোজা রেখেছি এবং আপনারই দেওয়া রিজিক দিয়ে ইফতার করছি</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>📖 রমজান সম্পর্কে আল্লাহ তাআলা বলেন</h2>
+    <div class="quote">
+      <p><b>সূরা বাকারা ১৮৩</b></p>
+      <p>"হে ঈমানদারগণ! তোমাদের উপর রোজা ফরজ করা হয়েছে, যেমন ফরজ করা হয়েছিল তোমাদের পূর্ববর্তীদের উপর, যাতে তোমরা তাকওয়া অর্জন করতে পারো।"</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>🕋 রমজান সম্পর্কে হাদিসে বর্ণিত আছে যে</h2>
+    <div class="quote">
+      <p>"যে ব্যক্তি ঈমানসহ সওয়াবের আশায় রমজানের রোজা রাখবে, তার পূর্বের সব গুনাহ মাফ করে দেওয়া হবে।" <br><b>- বুখারী, মুসলিম</b></p>
+    </div>
+    <div class="quote">
+      <p>"রোজা হলো ঢাল। রোজাদারের মুখের গন্ধ আল্লাহর কাছে মিশকের সুগন্ধির চেয়েও উত্তম।" <br><b>- বুখারী</b></p>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <p>আল্লাহ আমাদের সবাইকে রমজানের বরকত দান করুন। আমিন 🤲</p>
+</footer>
+
+<script>
+  // ২০২৭ সালের রমজানের আনুমানিক তারিখ - ২ মার্চ ২০২৭
+  const targetDate = new Date("Mar 2, 2027 04:00:00").getTime();
+
+  const timer = setInterval(function() {
+    let now = new Date().getTime();
+    let gap = targetDate - now;
+
+    let day = 1000 * 60 * 60 * 24;
+    let hour = 1000 * 60 * 60;
+    let min = 1000 * 60;
+    let sec = 1000;
+
+    if(gap > 0){
+      document.getElementById("days").innerText = String(Math.floor(gap / day)).padStart(2,'0');
+      document.getElementById("hours").innerText = String(Math.floor((gap % day) / hour)).padStart(2,'0');
+      document.getElementById("mins").innerText = String(Math.floor((gap % hour) / min)).padStart(2,'0');
+      document.getElementById("secs").innerText = String(Math.floor((gap % min) / sec)).padStart(2,'0');
+    } else {
+      clearInterval(timer);
+      document.getElementById("timerBox").innerHTML = "<h2 style='color:#FFD700; text-align:center;'>🌙 রমজান মোবারক 🌙</h2>";
+    }
+  }, 1000);
+</script>
+<div style="text-align: center; margin-top: 20px;"> 📧আপনার মতামত পাঠান/Feedback📧 </div> <div style="text-align: center; margin-top: 20px;"> <span id="myEmail">sajjadhoosen979@gmail.com </span> <button class="copy-btn" onclick="copyEmail()">কপি করুন</button> </div>
+
+</body>
+</html>
